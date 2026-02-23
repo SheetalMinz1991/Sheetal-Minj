@@ -1,0 +1,9 @@
+{
+  "name": "Gemini Pro Chat",
+  "description": "An advanced AI chat application powered by the Gemini Pro model, offering intelligent conversations and real-time interactions."
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone",
+    "camera"
+  ]
+}
